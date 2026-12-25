@@ -1,0 +1,60 @@
+
+# LangChain and LLM
+langchain
+langchain-core
+langchain-text-splitters
+langchain-mistralai
+
+# Speech-to-Text
+openai-whisper
+sarvamai
+
+# YouTube Audio Download
+yt-dlp
+
+# HuggingFace Embeddings
+langchain-huggingface
+sentence-transformers
+
+# Vector Database
+langchain-chroma
+chromadb
+
+# Environment Variables
+python-dotenv
+
+# Frontend
+streamlit
+
+# PDF Report Generation
+fpdf2
+
+
+# LangChain
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-mistralai
+
+# Vector Database
+langchain-chroma
+chromadb
+
+# HuggingFace Embeddings
+sentence-transformers
+
+# Audio Processing
+openai-whisper
+sarvamai
+yt-dlp
+pydub
+
+# Environment Variables
+python-dotenv
+
+# Frontend
+streamlit
+
+# PDF Generation
+fpdf2

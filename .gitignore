@@ -1,0 +1,25 @@
+# API keys
+.env
+.env.*
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Downloaded files
+downloads/
+downloades/
+*.wav
+*.mp3
+*.mp4
+*.webm
+*.m4a
+
+# Vector database
+vector_db/
+chroma_db/
+
+# Editor files
+.vscode/
+
